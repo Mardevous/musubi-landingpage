@@ -7,7 +7,7 @@ import {
 
 import '../styles/footer.css';
 
-function Footer({ onOpenModal }) {
+function Footer() {
 
     const currentYear = new Date().getFullYear();
 
@@ -73,11 +73,6 @@ function Footer({ onOpenModal }) {
                             Téléchargement
                         </a>
 
-                        <button
-                        type="button"
-                        className="footer-register"
-                        onClick={onOpenModal}
-                        >Inscription</button>
 
                     </nav>
 

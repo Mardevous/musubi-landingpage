@@ -1,4 +1,3 @@
-import Button from './Button.jsx';
 import '../styles/header.css';
 
 function Header() {
@@ -10,9 +9,9 @@ function Header() {
                     Musubi
                 </a>
 
-                <Button>
-                    Je souhaite être recontacté(e)
-                </Button>
+                <a href="#download" className="button-primary">
+                    Découvrir l'application
+                </a>
 
             </div>
         </header>

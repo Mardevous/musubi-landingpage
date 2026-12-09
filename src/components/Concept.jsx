@@ -1,7 +1,6 @@
-import Button from './Button.jsx';
 import '../styles/concept.css';
 
-function Concept({ onOpenModal }) {
+function Concept() {
     return (
         <section className="concept" id="concept">
             <div className="container concept-content">
@@ -12,9 +11,7 @@ function Concept({ onOpenModal }) {
                         Notre concept
                     </span>
 
-                    <h2>
-                        Qu'est-ce que Musubi ?
-                    </h2>
+                    <h2>Qu'est-ce que Musubi ?</h2>
 
                     <p>
                         Découvrez prochainement notre application
@@ -22,9 +19,9 @@ function Concept({ onOpenModal }) {
                         pour vous.
                     </p>
 
-                    <Button onClick={onOpenModal}>
-                        Je m'inscris
-                    </Button>
+                    <a href="#video" className="button-primary">
+                        En savoir plus
+                    </a>
 
                 </div>
 
