@@ -1,4 +1,6 @@
 import Header from './components/Header.jsx';
+import Hero from './components/Hero.jsx';
+
 
 function App() {
 
@@ -11,9 +13,9 @@ function App() {
     <h1 style={{ color: 'var(--primary)'}}>
       Musubi
     </h1>
-    <p>
-      Notre application arrive bientôt !
-    </p>
+    <main>
+      <Hero />
+      </main>
    </main>
    </>
   );
