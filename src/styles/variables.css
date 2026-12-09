@@ -1,0 +1,26 @@
+:root {
+    /* Palette Musubi */
+    --primary: #E01915;
+    --primary-dark: #B81411;
+    --blue: #37A9E1;
+    --orange: #FFAE00;
+    --pink: #E71D70;
+    --purple: #6D1C57;
+
+    /* Couleurs neutres */
+    --background: #FFFFFF;
+    --surface: #FFF4F3;
+    --text: #222222;
+    --text-muted: #666666;
+
+    /* Typographies */
+    --font-title: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Dimensions */
+    --container-width: 1200px;
+    --border-radius: 16px;
+
+    /* Transitions */
+    --transition: 0.3s ease;
+}
