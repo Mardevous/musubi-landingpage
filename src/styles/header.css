@@ -1,0 +1,30 @@
+.header {
+    background-color: var(--background);
+    border-bottom: 1px solid #eeeeee;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.header-logo {
+    font-family: var(--font-title);
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+@media (max-width: 480px) {
+    .header-logo {
+        font-size: 24px;
+    }
+
+    .header .button-primary {
+        font-size: 14px;
+        padding: 10px 18px;
+    }
+}
