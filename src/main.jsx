@@ -9,6 +9,7 @@ import '@fontsource/inter/500.css';
 
 import './styles/global.css';
 import './styles/button.css';
+import './styles/animations.css';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

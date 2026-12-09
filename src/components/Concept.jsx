@@ -1,8 +1,17 @@
+import useScrollReveal from '../hooks/useScrollReveal.js';
 import '../styles/concept.css';
 
 function Concept() {
+
+    const { elementRef, isVisible } = useScrollReveal();
+
     return (
-        <section className="concept" id="concept">
+        <section 
+        id="Concept"
+        ref={elementRef}
+        className={`concept scroll-reveal ${isVisible ? 'visible' : ''}`}
+        >
+
             <div className="container concept-content">
 
                 <div className="concept-text">

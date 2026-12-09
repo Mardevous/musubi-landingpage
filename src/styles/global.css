@@ -47,3 +47,17 @@ video {
     max-width: var(--container-width);
     margin: 0 auto;
 }
+
+/* Adaptation du conteneur */
+
+@media (max-width: 1024px) {
+    .container {
+        width: 92%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: calc(100% - 32px);
+    }
+}

@@ -12,7 +12,10 @@
     font-weight: 500;
 
     cursor: pointer;
-    transition: background-color var(--transition);
+    transition: 
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 
     display: inline-block;
     text-align: center;
@@ -21,9 +24,10 @@
 
 .button-primary:hover {
     background-color: var(--primary-dark);
+    transform: translateY(-3px);
+    box-sahow: 0 8px 20px rgba(224, 25, 21, 0.2);
 }
 
-.button-primary:focus-visible {
-    outline: 3px solid var(--purple);
-    outline-offset: 4px;
+.button-primary:active {
+    transform: translateY(0);
 }

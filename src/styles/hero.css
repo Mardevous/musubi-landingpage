@@ -110,3 +110,46 @@
         max-width: 300px;
     }
 }
+
+/* Animation du titre */
+
+.hero h1 {
+    animation: fadeInUp 0.8s ease both;
+}
+
+
+/* Animation de la description */
+
+.hero-description {
+    animation: fadeInUp 0.8s ease 0.2s both;
+}
+
+
+/* Animation du smartphone */
+
+.phone-mockup {
+    animation: float 4s ease-in-out infinite;
+}
+
+
+/* Animation des fonctionnalités */
+
+.feature {
+    animation: float 4s ease-in-out infinite;
+}
+
+.feature-blue {
+    animation-delay: 0.3s;
+}
+
+.feature-yellow {
+    animation-delay: 0.8s;
+}
+
+.feature-pink {
+    animation-delay: 1.2s;
+}
+
+.feature-purple {
+    animation-delay: 1.6s;
+}
