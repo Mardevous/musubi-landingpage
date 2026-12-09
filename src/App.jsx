@@ -1,5 +1,7 @@
 import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
+import Concept from './components/Concept.jsx';
+import VideoSection from './components/VideoSection.jsx';
 
 
 function App() {
@@ -15,6 +17,8 @@ function App() {
     </h1>
     <main>
       <Hero />
+      <Concept />
+      <VideoSection />
       </main>
    </main>
    </>
