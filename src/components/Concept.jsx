@@ -1,7 +1,7 @@
 import Button from './Button.jsx';
 import '../styles/concept.css';
 
-function Concept() {
+function Concept({ onOpenModal }) {
     return (
         <section className="concept" id="concept">
             <div className="container concept-content">
@@ -22,7 +22,7 @@ function Concept() {
                         pour vous.
                     </p>
 
-                    <Button>
+                    <Button onClick={onOpenModal}>
                         Je m'inscris
                     </Button>
 

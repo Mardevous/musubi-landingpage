@@ -1,0 +1,174 @@
+.footer {
+    padding: 60px 0 24px;
+    background-color: var(--background);
+    border-top: 1px solid #eeeeee;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 48px;
+}
+
+/* Identité de Musubi */
+
+.footer-logo {
+    display: inline-block;
+    font-family: var(--font-title);
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 16px;
+}
+
+.footer-brand p {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+/* Réseaux sociaux */
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+}
+
+.footer-socials button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.footer-socials button:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Navigation */
+
+.footer h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-navigation {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-navigation a,
+.footer-navigation span {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.footer-navigation a {
+    transition: color var(--transition);
+}
+
+.footer-navigation a:hover {
+    color: var(--primary);
+}
+
+/* Téléchargement */
+
+.footer-download {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-store {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 12px 20px;
+
+    background-color: #222222;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.footer-store:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* Informations légales */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    padding-top: 24px;
+    border-top: 1px solid #eeeeee;
+
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.footer-legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Adaptation sur tablette */
+
+@media (max-width: 900px) {
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+/* Adaptation sur mobile */
+
+@media (max-width: 600px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+.footer-register {
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: color var(--transition);
+}
+
+.footer-register:hover {
+    color: var(--primary);
+}

@@ -1,15 +1,23 @@
-import '../styles/button.css';
+import Button from './Button.jsx';
+import '../styles/header.css';
 
-function Button({ children, onClick }) {
+function Header({ onOpenModal }) {
+
     return (
-        <button
-            className="button-primary"
-            type="button"
-            onClick={onClick}
-        >
-            {children}
-        </button>
+        <header className="header">
+            <div className="container header-content">
+
+                <a href="/" className="header-logo">
+                    Musubi
+                </a>
+
+                <Button onClick={onOpenModal}>
+                    Je m'inscris
+                </Button>
+
+            </div>
+        </header>
     );
 }
 
-export default Button;
+export default Header;
