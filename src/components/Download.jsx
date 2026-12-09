@@ -1,16 +1,26 @@
+import useScrollReveal from '../hooks/useScrollReveal.js';
 import '../styles/download.css';
 
 function Download() {
+
+    const { elementRef, isVisible } = useScrollReveal();
+
     return (
-        <section className="download" id="download">
+        <section
+            id="download"
+            ref={elementRef}
+            className={`download scroll-reveal ${isVisible ? 'visible' : ''}`}
+        >
             <div className="container download-content">
 
                 <div className="download-visual">
 
                     <div className="download-phone">
+
                         <div className="download-screen">
                             <span>Musubi</span>
                         </div>
+
                     </div>
 
                 </div>
@@ -26,8 +36,8 @@ function Download() {
                     </h2>
 
                     <p>
-                        Retrouvez prochainement notre
-                        application sur iOS et Android.
+                        Retrouvez prochainement notre application
+                        sur iOS et Android.
                     </p>
 
                     <div className="store-buttons">

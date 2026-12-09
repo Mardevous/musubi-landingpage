@@ -135,7 +135,7 @@
 /* Animation des fonctionnalités */
 
 .feature {
-    animation: float 4s ease-in-out infinite;
+    animation: float 4s ease-in-out 1;
 }
 
 .feature-blue {

@@ -82,3 +82,9 @@
     opacity: 1;
     transform: translateY(0);
 }
+
+.scroll-reveal:focus-within {
+    opacity: 1;
+    transform: none;
+    transition: none;
+}
