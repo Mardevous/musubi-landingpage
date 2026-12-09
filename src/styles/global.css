@@ -61,3 +61,25 @@ video {
         width: calc(100% - 32px);
     }
 }
+
+/* Lien d'évitement */
+
+.skip-link {
+    position: absolute;
+    top: 12px;
+    left: 16px;
+
+    padding: 12px 20px;
+
+    background-color: var(--primary-dark);
+    color: white;
+
+    border-radius: 8px;
+    z-index: 1000;
+
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}

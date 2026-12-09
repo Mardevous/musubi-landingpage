@@ -66,29 +66,29 @@
 .feature-blue {
     top: 15%;
     left: 0;
-    background-color: #32A6D5;
-    color: #222;
+    background-color: var(--blue);
+    color: var(--white);
 }
 
 .feature-yellow {
     top: 15%;
     right: 0;
-    background-color: #FFAE00;
-    color: #222;
+    background-color: var(--orange);
+    color: var(--black);
 }
 
 .feature-pink {
     bottom: 15%;
     left: 0;
-    background-color: #E71D70;
-    color: #111;
+    background-color: var(--pink);
+    color: var(--white);
 }
 
 .feature-purple {
     bottom: 15%;
     right: 0;
-    background-color: #6D1C57;
-    color: white;
+    background-color: var(--purple);
+    color: var(--white);
 }
 
 /* Adaptation sur mobile */

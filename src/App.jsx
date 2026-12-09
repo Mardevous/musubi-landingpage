@@ -8,13 +8,18 @@ import Footer from './components/Footer.jsx';
 function App() {
     return (
         <>
-            <Header />
 
-            <main>
+        <a href="#main-content" className="skip-link">
+            Aller au contenu principal
+        </a>
+            <Header />
+            
+            <main id="main-content" tabIndex={-1}>
                 <Hero />
                 <Concept />
                 <VideoSection />
                 <Download />
+
             </main>
 
             <Footer />

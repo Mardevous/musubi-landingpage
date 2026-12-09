@@ -25,7 +25,7 @@
 .button-primary:hover {
     background-color: var(--primary-dark);
     transform: translateY(-3px);
-    box-shadow: 0 8px 20px rgba(224, 25, 21, 0.2);
+    box-shadow: 0 8px 20px rgba(197, 22, 18, 0.2);
 }
 
 .button-primary:active {

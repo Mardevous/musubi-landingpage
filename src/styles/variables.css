@@ -1,26 +1,42 @@
 :root {
-    /* Palette Musubi */
-    --primary: #E01915;
-    --primary-dark: #B81411;
-    --blue: #37A9E1;
-    --orange: #FFAE00;
-    --pink: #E71D70;
-    --purple: #6D1C57;
+    /* Couleurs principales */
+
+    --primary: #C51612;
+    --primary-dark: #A5120F;
+
+    /* Couleurs secondaires */
+
+    --blue: #1676A8;
+    --orange: #E29B0E;
+    --pink: #B80F52;
+    --purple: #541342;
 
     /* Couleurs neutres */
-    --background: #FFFFFF;
+
+    --white: #FFFFFF;
+    --black: #000000;
+
+    /* Arrière-plans */
+
+    --background: var(--white);
     --surface: #FFF4F3;
-    --text: #222222;
+
+    /* Textes */
+
+    --text: var(--black);
     --text-muted: #666666;
 
-    /* Typographies */
+    /* Typographie */
+
     --font-title: 'Poppins', sans-serif;
     --font-body: 'Inter', sans-serif;
 
-    /* Dimensions */
+    /* Mise en page */
+
     --container-width: 1200px;
     --border-radius: 16px;
 
-    /* Transitions */
+    /* Animations */
+
     --transition: 0.3s ease;
 }
