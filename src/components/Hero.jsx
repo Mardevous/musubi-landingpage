@@ -1,43 +1,22 @@
 import '../styles/hero.css';
 
 function Hero() {
-
-    const features = [
-        { id: 1, title: 'Fonctionnalité 1', color: 'blue' },
-        { id: 2, title: 'Fonctionnalité 2', color: 'yellow' },
-        { id: 3, title: 'Fonctionnalité 3', color: 'pink' },
-        { id: 4, title: 'Fonctionnalité 4', color: 'purple' }
-    ];
-
     return (
         <section className="hero">
             <div className="container">
-
                 <h1>Découvrez Musubi</h1>
-
                 <p className="hero-description">
                     Notre application arrive bientôt !
                 </p>
 
-                <div className="hero-visual">
-
-                    <div className="phone-mockup">
-                        <div className="phone-screen">
-                            <span>Musubi</span>
-                        </div>
-                    </div>
-
-                    {features.map((feature) => (
-                        <div
-                            key={feature.id}
-                            className={`feature feature-${feature.color}`}
-                        >
-                            {feature.title}
-                        </div>
-                    ))}
-
-                </div>
-
+                <img
+                    className="hero-visual"
+                    src={`${import.meta.env.BASE_URL}images/bfc42d853267bdca0cdb1eeaf994f83a.jpg`}
+                    alt="Deux personnes côte à côte, chacune avec un fil rouge noué à un doigt"
+                    width={1200}
+                    height={1595}
+                    fetchPriority="high"
+                />
             </div>
         </section>
     );
