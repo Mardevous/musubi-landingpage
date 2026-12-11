@@ -18,7 +18,12 @@ function Footer({ onSignup }) {
                     <div className="footer-brand">
 
                         <a href="/" className="footer-logo">
-                            Musubi
+                            <img
+                                src={`${import.meta.env.BASE_URL}images/logo%20mascotte%20noir.png`}
+                                alt="Musubi – Accueil"
+                                width={1603}
+                                height={1351}
+                            />
                         </a>
 
                         <p>
