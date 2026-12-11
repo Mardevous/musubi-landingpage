@@ -17,9 +17,12 @@ function Download() {
 
                     <div className="download-phone">
 
-                        <div className="download-screen">
-                            <span>Musubi</span>
-                        </div>
+                        <img
+                            className="download-screen"
+                            src={`${import.meta.env.BASE_URL}images/hero/Maquette — Accueil (Mobile).png`}
+                            alt="Maquette Accueil de Musubi"
+                            loading="lazy"
+                        />
 
                     </div>
 
