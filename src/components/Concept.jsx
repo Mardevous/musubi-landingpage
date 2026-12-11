@@ -34,9 +34,14 @@ function Concept() {
 
                 </div>
 
-                <div className="concept-visual">
-                    <span>Future illustration</span>
-                </div>
+                <img
+                    className="concept-visual"
+                    src={`${import.meta.env.BASE_URL}images/bfc42d853267bdca0cdb1eeaf994f83a.jpg`}
+                    alt="Deux personnes côte à côte, chacune avec un fil rouge noué à un doigt"
+                    width={1200}
+                    height={1595}
+                    loading="lazy"
+                />
 
             </div>
         </section>
