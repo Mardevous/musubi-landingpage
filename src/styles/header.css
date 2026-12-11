@@ -11,16 +11,14 @@
     gap: 16px;
 }
 
-.header-logo {
-    font-family: var(--font-title);
-    font-size: 32px;
-    font-weight: 700;
-    color: var(--primary);
+.header-logo img {
+    width: 64px;
+    height: auto;
 }
 
 @media (max-width: 480px) {
-    .header-logo {
-        font-size: 24px;
+    .header-logo img {
+        width: 48px;
     }
 
     .header .button-primary {
