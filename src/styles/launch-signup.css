@@ -1,0 +1,54 @@
+.launch-signup {
+    width: min(440px, calc(100% - 32px));
+    max-height: calc(100% - 32px);
+    padding: 28px;
+    color: var(--text);
+    background-color: var(--surface);
+    border: 0;
+    border-radius: 24px;
+}
+
+.launch-signup::backdrop {
+    background-color: rgb(0 0 0 / 55%);
+}
+
+.launch-signup h2 {
+    padding-right: 36px;
+    color: var(--primary);
+}
+
+.launch-signup-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+}
+
+.launch-signup-close button {
+    width: 44px;
+    height: 44px;
+    color: var(--text);
+    background: transparent;
+    border: 0;
+    border-radius: 50%;
+    font-size: 24px;
+}
+
+.launch-signup-form {
+    display: grid;
+    gap: 12px;
+}
+
+.launch-signup-form input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--text-muted);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.launch-signup-form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}

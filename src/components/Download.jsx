@@ -1,7 +1,7 @@
 import useScrollReveal from '../hooks/useScrollReveal.js';
 import '../styles/download.css';
 
-function Download() {
+function Download({ onSignup }) {
 
     const { elementRef, isVisible } = useScrollReveal();
 
@@ -43,27 +43,9 @@ function Download() {
                         sur iOS et Android.
                     </p>
 
-                    <div className="store-buttons">
-
-                        <button
-                            className="store-button"
-                            type="button"
-                            disabled
-                        >
-                            <span>Bientôt sur</span>
-                            <strong>App Store</strong>
-                        </button>
-
-                        <button
-                            className="store-button"
-                            type="button"
-                            disabled
-                        >
-                            <span>Bientôt sur</span>
-                            <strong>Google Play</strong>
-                        </button>
-
-                    </div>
+                    <button className="button-primary" type="button" aria-haspopup="dialog" onClick={onSignup}>
+                        Me prévenir de sa sortie !
+                    </button>
 
                 </div>
 

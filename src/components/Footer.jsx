@@ -1,13 +1,8 @@
-import {
-    FaInstagram,
-    FaTiktok,
-    FaApple,
-    FaGooglePlay
-} from 'react-icons/fa';
+import { FaInstagram, FaTiktok } from 'react-icons/fa';
 
 import '../styles/footer.css';
 
-function Footer() {
+function Footer({ onSignup }) {
 
     const currentYear = new Date().getFullYear();
 
@@ -80,24 +75,10 @@ function Footer() {
 
                     <div className="footer-download">
 
-                        <h3>Téléchargement</h3>
+                        <h3>Sortie de Musubi</h3>
 
-                        <button
-                            className="footer-store"
-                            type="button"
-                            disabled
-                        >
-                            <FaApple />
-                            App Store
-                        </button>
-
-                        <button
-                            className="footer-store"
-                            type="button"
-                            disabled
-                        >
-                            <FaGooglePlay />
-                            Google Play
+                        <button className="button-primary" type="button" aria-haspopup="dialog" onClick={onSignup}>
+                            Me prévenir de sa sortie !
                         </button>
 
                     </div>

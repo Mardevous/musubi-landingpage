@@ -1,6 +1,6 @@
 import '../styles/header.css';
 
-function Header() {
+function Header({ onSignup }) {
     return (
         <header className="header">
             <div className="container header-content">
@@ -9,9 +9,9 @@ function Header() {
                     Musubi
                 </a>
 
-                <a href="#download" className="button-primary">
+                <button className="button-primary" type="button" aria-haspopup="dialog" onClick={onSignup}>
                     Découvrir l'application
-                </a>
+                </button>
 
             </div>
         </header>
